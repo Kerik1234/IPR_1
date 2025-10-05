@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Запись в сервисный центр</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Запись в сервисный центр</h2>
+        <form action="process.php" method="POST">
+            <label>Тип устройства:</label>
+            <input type="text" name="device_type" required>
+
+            <label>Модель устройства:</label>
+            <input type="text" name="device_model" required>
+
+            <label>Описание проблемы:</label>
+            <textarea name="problem_description" rows="4" required></textarea>
+
+            <label>Желаемая дата обращения:</label>
+            <input type="date" name="desired_date" required>
+
+            <button type="submit">Отправить заявку</button>
+        </form>
+    </div>
+</body>
+</html>
